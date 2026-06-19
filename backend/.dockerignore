@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+meeting-data/
+.env
+.git
+.gitignore
+*.db
+*.sqlite
